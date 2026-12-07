@@ -11,11 +11,28 @@ You should be able to use this repo to prototype your own multi-agent realtime v
 
 ## Setup
 
-- This is a Next.js typescript app
-- Install dependencies with `npm i`
-- Add your `OPENAI_API_KEY` to your env
-- Start the server with `npm run dev`
-- Open your browser to [http://localhost:3000](http://localhost:3000) to see the app. It should automatically connect to the `simpleExample` Agent Set.
+The project consists of a Next.js frontend and an ASP.NET Core backend API. The backend will automatically start and manage the frontend.
+
+1. Install the [.NET SDK 9.0](https://dotnet.microsoft.com/download) or later
+2. Navigate to the API directory:
+   ```bash
+   cd OpenAIRealtimeAgents.API
+   ```
+3. Configure your OpenAI API key using .NET User Secrets:
+   ```bash
+   dotnet user-secrets set "OpenAI:ApiKey" "your-api-key-here"
+   ```
+4. Start the application:
+   ```bash
+   dotnet run
+   ```
+
+This will:
+- Start the ASP.NET Core API at http://localhost:5065 (Swagger UI at /swagger)
+- Install frontend dependencies (if needed)
+- Start the Next.js frontend at http://localhost:3000
+
+The application will automatically open in your default browser at http://localhost:3000.
 
 ## Configuring Agents
 Configuration in `src/app/agentConfigs/simpleExample.ts`

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "OP3htm785cLQWvlIygAtON4xbuaSv2QbW0XlsBDtIv8=",
+  "Source": "OpenAIRealtimeAgents.API",
+  "BasePath": "_content/OpenAIRealtimeAgents.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
